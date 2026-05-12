@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller Interactivo - Banco de Preguntas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orbit"></div>
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Clase 1 + Leccion 1 - Capitulo 2</p>
+        <h1>Taller Interactivo de Python</h1>
+        <p class="subtitle">
+          Responde preguntas sobre variables, entradas, operaciones, f-strings,
+          division entera, modulo, potencias e <span>import math</span>.
+        </p>
+        <div class="hero-meta">
+          <div>
+            <span class="label">Duracion sugerida</span>
+            <strong>1 hora</strong>
+          </div>
+          <div>
+            <span class="label">Calificacion</span>
+            <strong>Sobre 100</strong>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Tu progreso</h2>
+        <div class="score" id="score">0</div>
+        <p class="score-label">puntos</p>
+        <div class="progress">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <p class="progress-text" id="progress-text">0/0 respondidas</p>
+        <div class="actions">
+          <button class="btn" id="finalize">Finalizar y bloquear</button>
+          <button class="btn btn-alt" id="retry">Reintentar (mas facil)</button>
+        </div>
+        <p class="status" id="status"></p>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="panel" id="instructions">
+        <h3>Como jugar</h3>
+        <ul>
+          <li>Lee la pregunta con calma y elige una opcion.</li>
+          <li>Las preguntas van de nivel medio-facil a dificil.</li>
+          <li>No se muestran respuestas hasta finalizar.</li>
+          <li>Tu calificacion se guarda automaticamente.</li>
+          <li>Puedes recargar la pagina sin perder tu avance.</li>
+        </ul>
+      </section>
+
+      <section class="panel" id="questions"></section>
+
+      <section class="panel" id="summary">
+        <h3>Resumen</h3>
+        <p id="summary-text">
+          Responde las preguntas para ver tu calificacion final.
+        </p>
+        <div class="review" id="review"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Banco de preguntas - Python basico sin condicionales.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
